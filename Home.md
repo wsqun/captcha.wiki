@@ -11,6 +11,8 @@
 1. 加载字体文件（消耗磁盘IO）
 2. 绘画（消耗CPU）
 
+![image](https://user-images.githubusercontent.com/20518359/192949589-6cb056a5-a6be-4ca2-a26c-89825d989507.png)  ![image](https://user-images.githubusercontent.com/20518359/192949655-84d50163-3103-46ae-9f03-aa39f50716f9.png)
+
 
 
 ### 优化思路
